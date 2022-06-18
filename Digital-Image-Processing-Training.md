@@ -19,7 +19,7 @@ Bilinear Interpolation for images
 https://www.youtube.com/watch?v=8bTDssnJyZc
 
 Cubic/Bicubic Interpolation  
-https://www.youtube.com/watch?v=poY_nGzEEWM
-https://www.paulinternet.nl/?page=bicubic
+https://www.youtube.com/watch?v=poY_nGzEEWM  
+https://www.paulinternet.nl/?page=bicubic  
 
 
