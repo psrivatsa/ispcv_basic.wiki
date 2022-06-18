@@ -12,5 +12,11 @@ https://nptel.ac.in/courses/108103174
 Coursera  
 https://www.coursera.org/learn/image-processing#about
 
+Discrete Wavelet Transform for images
+https://www.youtube.com/watch?v=1BTyUIPMMbw
+
+Bilinear Interpolation for images
+https://www.youtube.com/watch?v=8bTDssnJyZc
+
 
 
