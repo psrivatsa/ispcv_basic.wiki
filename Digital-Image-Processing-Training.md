@@ -14,6 +14,15 @@ RGB Bayer - https://www.siliconimaging.com/RGB%20Bayer.htm
 windows formats - https://docs.microsoft.com/en-us/windows/win32/medfound/10-bit-and-16-bit-yuv-video-formats  
 android formats - https://developer.android.com/reference/android/graphics/ImageFormat  
 
+CFA  
+https://en.wikipedia.org/wiki/Color_filter_array  
+
+Demosaic  
+https://www.site.uottawa.ca/~edubois/CFA/  
+
+White Balance  
+https://www.image-engineering.de/library/image-quality/factors/1079-white-balance  
+
 Coursera  
 https://www.coursera.org/learn/image-processing#about
 
