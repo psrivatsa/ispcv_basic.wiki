@@ -22,7 +22,7 @@ Cubic/Bicubic Interpolation
 https://www.youtube.com/watch?v=poY_nGzEEWM  
 https://www.paulinternet.nl/?page=bicubic  
 
-Alpha Blending and Compositing
+Alpha Blending and Compositing 
 https://www.w3.org/TR/compositing-1/
 http://ssp.impulsetrain.com/porterduff.html  (Porter-Duff)
 https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/graphics/skiasharp/effects/blend-modes/porter-duff
